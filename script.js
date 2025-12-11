@@ -104,7 +104,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 });
 
 // ============================================
-// 5. GRÁFICO INTERACTIVO CON CHART.JS
+// 5. GRÁFICO INTERACTIVO
 // ============================================
 const ctx = document.getElementById('roiChart');
 
@@ -370,7 +370,6 @@ if ('loading' in HTMLImageElement.prototype) {
         img.src = img.dataset.src;
     });
 } else {
-    // Fallback para navegadores antiguos
     const script = document.createElement('script');
     script.src = 'https://cdnjs.cloudflare.com/ajax/libs/lazysizes/5.3.2/lazysizes.min.js';
     document.body.appendChild(script);
@@ -397,7 +396,7 @@ const throttledScroll = throttle(() => {
 window.addEventListener('scroll', throttledScroll);
 
 // ============================================
-// 9. PRELOADER (OPCIONAL)
+// 9. PRELOADER
 // ============================================
 window.addEventListener('load', () => {
     document.body.classList.add('loaded');
