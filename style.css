@@ -243,9 +243,15 @@ h1, h2, h3, h4 {
     animation: bounce 2s infinite;
 }
 
+/* Animación Bounce para el indicador de scroll */
 @keyframes bounce {
-    0%, 100% { transform: translateX(-50%) translateY(0); }
-    50% { transform: translateX(-50%) translateY(10px); }
+    0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+    40% {transform: translateY(-10px);}
+    60% {transform: translateY(-5px);}
+}
+
+.scroll-indicator i {
+    animation: bounce 2s infinite;
 }
 
 /* SECTIONS */
@@ -974,6 +980,17 @@ footer {
 
 .animate-fade-in-delay {
     animation: fadeIn 1s ease-out 0.6s both;
+}
+
+/* CORRECCIÓN DE CONTRASTE EN SECCIÓN ROADMAP */
+.section-gradient .section-tag {
+    color: rgba(255, 255, 255, 0.9) !important; /* Fuerza el color blanco */
+    background: rgba(255, 255, 255, 0.15); /* Fondo semitransparente blanco */
+    border: 1px solid rgba(255, 255, 255, 0.3); /* Borde blanco sutil */
+}
+
+.section-gradient .section-description {
+    color: rgba(255, 255, 255, 0.95) !important; /* Texto descripción más legible */
 }
 
 @keyframes fadeIn {
